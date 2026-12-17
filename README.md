@@ -1,4 +1,4 @@
-# net-sandbox-test
+# net-sandbox
 
 Reproducible Linux networking **builds** and **drills** running inside **GitHub Codespaces**.
 
