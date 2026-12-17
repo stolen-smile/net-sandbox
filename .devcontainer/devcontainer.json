@@ -1,0 +1,11 @@
+{
+  "name": "net-sandbox-test",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": [
+    "--privileged",
+    "--cap-add=NET_ADMIN"
+  ],
+  "remoteUser": "vscode"
+}
