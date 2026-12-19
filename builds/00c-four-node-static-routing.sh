@@ -4,7 +4,7 @@ set -euo pipefail
 #clean up
 sudo ip -all netns delete
 
-sudo ip list
+sudo ip netns list
 
 #create devices 
 sudo ip netns add pc1
