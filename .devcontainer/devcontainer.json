@@ -7,5 +7,6 @@
     "--privileged",
     "--cap-add=NET_ADMIN"
   ],
-  "remoteUser": "vscode"
+  "remoteUser": "vscode",
+  "postStartCommand": "sudo nohup tailscaled --tun=userspace-networking --statedir=/var/lib/tailscale > /tmp/tailscaled.log 2>&1 & sleep 2 && sudo tailscale up --ssh --hostname=net-sandbox"
 }
