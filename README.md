@@ -38,6 +38,7 @@ Deliberately broken topologies for live diagnosis and fixing:
 * **`01-broken-edge.sh`** — 4-node edge network (`client ↔ isp ↔ fw ↔ web`) with hidden routing, NAT, and stateful firewall bugs.
 * **`02-broken-dmz.sh`** — 4-node DMZ setup (`ext-pc ↔ r-isp ↔ edge-fw ↔ app`) combining broken routing, NAT, and DNAT rules.
 * **`03-broken-dhcp-dns.sh`** — LAN topology with `dnsmasq` combining `iptables` DHCP drops (UDP/67), misconfigured DHCP DNS options, and mismatched DNS A records.
+* **`breaks/04-small-office.sh`** — classic small office star topology with a central router/firewall, an L2 switch, Staff LAN, Guest Wi-Fi isolation, an internal web/intranet server, local `dnsmasq`, and an ISP/WAN link
 
 ## Quick Usage
 ```bash
