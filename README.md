@@ -42,6 +42,8 @@ Realistic organization-style topologies with injected faults. Run the script, di
 | `breaks/05-pc-club.sh` | PC club / gaming cafe (Star + Port-Forward) | `pc1`/`pc2` (DHCP), `sw-lan` bridge, `cache` (`:80`), `gw` (`MASQUERADE` + `DNAT :8080 -> :80`), `isp` ↔ `ext-player` |
 | `breaks/06-school.sh` | Segmented school (Hub-and-Spoke) | `admin`, `student`, `lab-pc`, shared `portal` (HTTP + `dnsmasq`), `core-gw`, `isp` ↔ `ext-edu` |
 | `breaks/07-prod-ai-app.sh` | Three-tier production AI app (Microsegmented) | `user`, `ext-ai`, `isp`, `edge-fw`, DMZ `api-gw` (`:80`), `app` (`:8080`), `db` (`:5432`), `dns` (`:53`) |
+| `breaks/08-full-office-lb.sh` | Full office + L4 Load Balancer | `emp`, `dhcp`, `dns`, `sw-off`, `edge-fw`, `sw-dmz`, `lb` (`:80` round-robin DNAT), `sw-back`, `web1`, `web2` |
+| `breaks/09-zero-trust-microseg.sh` | Zero Trust microsegmentation | `frontend` → `fw-api` → `api` → `fw-auth` → `auth` → `fw-db` → `db` (service-boundary firewalls + strict routing) |
 
 ## Quick Usage
 ```bash
